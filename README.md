@@ -1,1 +1,1 @@
-releases产物
+# minicat-releases
